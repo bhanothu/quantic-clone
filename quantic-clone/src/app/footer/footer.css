@@ -1,0 +1,22 @@
+.footer {
+  border-top: 1px solid #252838;
+  padding: 32px clamp(1rem, 4vw, 3rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  color: #5c6080;
+  font-size: 12px;
+
+  .footer-links {
+    display: flex;
+    gap: 16px;
+
+    a {
+      color: #8b8fa8;
+      text-decoration: none;
+      &:hover { color: #f0f1f5; }
+    }
+  }
+}
